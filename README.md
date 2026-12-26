@@ -14,12 +14,5 @@ A responsive personal portfolio website built with **HTML, CSS and JavaScript**.
 2. Open the folder in VS Code.
 3. Open `index.html` in your browser, or use the Live Server extension.
 
-## Before publishing
-- Replace the sample project titles and descriptions with your real projects.
-- Add the correct repository links for each project.
-- Replace `YOUR_EMAIL@example.com` in `index.html` with your email.
-- Review the skills list and keep only skills you can confidently discuss.
-- Check your education details and update them if needed.
-
 ## Built with
 HTML5 · CSS3 · JavaScript
